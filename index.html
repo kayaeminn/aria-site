@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aria — Chess</title>
+<style>
+  :root {
+    --bg: #faf8f5;
+    --surface: #ffffff;
+    --text: #1c1b22;
+    --text-2: #5c5a66;
+    --accent: #6c4cff;
+    --accent-2: #5b8def;
+    --outline: #ece9f2;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14131a;
+      --surface: #1d1b25;
+      --text: #f3f1f7;
+      --text-2: #a7a3b3;
+      --accent: #8b6cff;
+      --outline: #2a2833;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    display: flex; align-items: center; justify-content: center;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 560px; padding: 48px 24px; text-align: center; }
+  .logo {
+    width: 88px; height: 88px; border-radius: 22px; margin: 0 auto 20px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 46px; color: #fff; font-weight: 800;
+    box-shadow: 0 12px 30px rgba(108,76,255,0.35);
+  }
+  h1 { font-size: 38px; margin: 8px 0 6px; letter-spacing: -0.02em; }
+  p { color: var(--text-2); font-size: 17px; line-height: 1.6; margin: 0 auto 28px; max-width: 420px; }
+  .links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  a.btn {
+    display: inline-block; padding: 13px 22px; border-radius: 14px;
+    border: 1px solid var(--outline); background: var(--surface);
+    color: var(--text); text-decoration: none; font-weight: 600; font-size: 15px;
+  }
+  a.btn.primary {
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    color: #fff; border: none;
+  }
+  footer { margin-top: 40px; color: var(--text-2); font-size: 13px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="logo">A</div>
+    <h1>Aria</h1>
+    <p>A premium, fully offline chess learning app for iOS &amp; Android. Play, solve, learn — no account, no internet required.</p>
+    <div class="links">
+      <a class="btn primary" href="privacy.html">Privacy Policy</a>
+      <a class="btn" href="support.html">Support</a>
+    </div>
+    <footer>© 2026 Aria · <a href="mailto:eminkaya1903@hotmail.com" style="color:var(--text-2)">eminkaya1903@hotmail.com</a></footer>
+  </div>
+</body>
+</html>
